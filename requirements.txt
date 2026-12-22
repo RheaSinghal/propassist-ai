@@ -1,0 +1,6 @@
+streamlit>=1.40
+chromadb>=0.5
+sentence-transformers>=3.0
+google-genai
+pandas
+python-dotenv
